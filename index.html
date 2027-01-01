@@ -111,7 +111,6 @@
     <option value="3">Zoom: 3x</option>
   </select>
   <button id="btnMP" class="btn primary">AI Detect (MediaPipe)</button>
-  <button id="btnAI" class="btn">AI Detect (Custom ONNX)</button>
   <button id="btnExport" class="btn success">Export JSON</button>
   <div class="spacer"></div>
   <span class="muted" id="modelStatus">status: loading model...</span>
@@ -896,7 +895,7 @@ async function runDetect(mode){
 $('btnMP').onclick = () => runDetect('mediapipe');
 $('btnAI').onclick = () => runDetect('custom');
 
-initONNX();
+
 draw();
 </script>
 </body>
