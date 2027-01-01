@@ -1,15 +1,14 @@
 # FaceLandmark Web
 
-Experimental single-file browser prototype for facial landmark mapping and craniofacial ratio/angle calculations.
+Experimental single-file browser prototype for facial landmark mapping and craniofacial ratio/angle calculations using `@mediapipe/tasks-vision`.
 
-## Current Status
-- Early-stage public repository (`darideepseek.html`)
-- Built for client-side experimentation and iterative UI/math refinement
+> **Disclaimer:** This tool is strictly for experimental and educational purposes. All metrics, ranges, and scores are heuristic and **not** medical or clinical advice.
 
 ## How to Run
 1. Download or clone this repository.
-2. Open `darideepseek.html` in a modern desktop browser (camera permissions may be required if live capture is enabled).
+2. Open `index.html` in a modern desktop browser.
+3. Upload a front-facing photo and click **AI Detect (MediaPipe)**.
 
-## Notes
-- No API keys or secrets are stored in this repository.
-- Planned next steps: document landmark indices, verify edge cases, and add a clean license file.
+## Privacy & Notes
+- All processing happens locally in your browser; no images are uploaded to a server.
+- Do not commit personal photos or exported JSON landmark files to public repositories.
